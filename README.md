@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="assets/complexity-logo.png" alt="Complexity Logo" width="600">
-</p>
+![Logo](assets/logo-dark.png#gh-dark-mode-only)
+![Logo](assets/logo-light.png#gh-light-mode-only)
 
 <h1 align="center">Complexity</h1>
 
